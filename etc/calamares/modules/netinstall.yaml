@@ -304,6 +304,13 @@
     - bluedevil
     - breeze-gtk
     - dolphin
+    # dolphin-plugins, kio-admin and kdialog also come through
+    # genesi-kde-settings; named here so a new install does not depend on that.
+    # okular: a stock Plasma reads PDFs; testers missed it.
+    - dolphin-plugins
+    - kio-admin
+    - kdialog
+    - okular
     - egl-wayland
     - konsole
     - kate
